@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tee Jay Movie Center</title>
+
+    <!-- Connect external CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">TEE JAY MOVIE CENTER</div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#movies">Movies</a>
+            <a href="#footer">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to Tee Jay Movie Center</h1>
+
+        <p>Your world of movies, entertainment and great stories.</p>
+
+        <button onclick="document.getElementById('movies').scrollIntoView()">
+            Explore Movies
+        </button>
+    </section>
+
+    <section class="section" id="movies">
+
+        <h2>Explore Our Movies</h2>
+
+        <input
+            type="text"
+            class="search"
+            id="search"
+            placeholder="Search for a movie..."
+        >
+
+        <div class="categories">
+
+            <button class="active" data-category="All">All</button>
+            <button data-category="Action">Action</button>
+            <button data-category="Drama">Drama</button>
+            <button data-category="Comedy">Comedy</button>
+            <button data-category="Sci-Fi">Sci-Fi</button>
+
+        </div>
+
+        <div class="movie-grid" id="movieGrid">
+
+            <div class="movie" data-category="Action">
+                <div class="poster">ACTION MOVIE</div>
+
+                <div class="movie-info">
+                    <h3>Movie Title One</h3>
+                    <p>Action | 2026</p>
+                </div>
+            </div>
+
+            <div class="movie" data-category="Drama">
+                <div class="poster">DRAMA MOVIE</div>
+
+                <div class="movie-info">
+                    <h3>Movie Title Two</h3>
+                    <p>Drama | 2026</p>
+                </div>
+            </div>
+
+            <div class="movie" data-category="Comedy">
+                <div class="poster">COMEDY MOVIE</div>
+
+                <div class="movie-info">
+                    <h3>Movie Title Three</h3>
+                    <p>Comedy | 2026</p>
+                </div>
+            </div>
+
+            <div class="movie" data-category="Sci-Fi">
+                <div class="poster">SCI-FI MOVIE</div>
+
+                <div class="movie-info">
+                    <h3>Movie Title Four</h3>
+                    <p>Sci-Fi | 2026</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="footer">
+        <p>&copy; 2026 Tee Jay Movie Center. All rights reserved.</p>
+    </footer>
+
+    <!-- Connect external JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
